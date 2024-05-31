@@ -1,11 +1,23 @@
 You can just add the repository/dependecy for gradle or maven to your project
 
+# Gradle
+
 Repository (gradle):
 ```
 repositories {
   maven("https://repo.derioo.de/releases")
 }
 ```
+
+Dependency (gradle):
+```
+dependencies {
+  implementation("de.derioo:javautils:1.4.5")
+}
+```
+
+# Maven
+
 Repository (maven):
 ```
 <repositories>
@@ -17,14 +29,6 @@ Repository (maven):
 </repositories>
 ```
 
-#
-
-Dependency (gradle):
-```
-dependencies {
-  implementation("de.derioo:javautils:1.4.5")
-}
-```
 Dependency (maven):
 ```
 <dependencies>
