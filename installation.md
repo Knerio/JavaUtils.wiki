@@ -6,13 +6,6 @@ repositories {
   maven("https://repo.derioo.de/releases")
 }
 ```
-Repository (mave
-Repository (gradle):
-```
-repositories {
-  maven("https://repo.derioo.de/releases")
-}
-```
 Repository (maven):
 ```
 <repositories>
@@ -23,7 +16,8 @@ Repository (maven):
   </repository>
 </repositories>
 ```
-  
+#
+
 Dependency (gradle):
 ```
 dependencies {
