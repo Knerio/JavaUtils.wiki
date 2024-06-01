@@ -12,11 +12,12 @@ repositories {
 Dependency (gradle):
 ```
 dependencies {
-  implementation("de.derioo.javautils:[sub-project]:1.4.13")
+  implementation("de.derioo.javautils:[subproject]:2.1.1")
 }
 ```
 Available subprojects:
 - common
+- paper
 
 # Maven
 
@@ -44,3 +45,4 @@ Dependency (maven):
 
 Available subprojects:
 - common
+- paper
