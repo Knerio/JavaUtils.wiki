@@ -2,14 +2,14 @@ You can just add the repository/dependecy for gradle or maven to your project
 
 # Gradle
 
-Repository (gradle):
+Repository (gradle): - Not maintained anymore
 ```
 repositories {
   maven("https://repo.derioo.de/releases")
 }
 ```
 
-Dependency (gradle):
+Dependency (gradle): - Not maintained anymore
 ```
 dependencies {
   implementation("de.derioo.javautils:[subproject]:2.7.0")
@@ -22,7 +22,7 @@ Available subprojects:
 
 # Maven
 
-Repository (maven):
+Repository (maven): - Not maintained anymore
 ```
 <repositories>
   <repository>
@@ -33,7 +33,7 @@ Repository (maven):
 </repositories>
 ```
 
-Dependency (maven):
+Dependency (maven): - Not maintained anymore
 ```
 <dependencies>
   <dependency>
@@ -44,7 +44,7 @@ Dependency (maven):
 </dependencies>
 ```
 
-Available subprojects:
+Available subprojects: - Not maintained anymore
 - common
 - paper
 - discord
